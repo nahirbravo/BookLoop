@@ -1,0 +1,32 @@
+/* Google Fonts — Playfair Display (display) + Inter (body) — debe ir primero */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&family=Inter:wght@300;400;500;600&display=swap');
+
+/* T003 — Tailwind CSS v4 */
+@import "tailwindcss";
+
+/* Design tokens */
+@theme {
+  --color-cream: #EDE9DC;
+  --color-cream-dark: #D8D3C6;
+  --color-cream-border: #E0DBD0;
+  --color-ink: #1C1917;
+  --color-ink-muted: #78716C;
+  --color-ink-faint: #A8A29E;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Base */
+html, body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-cream-border); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-ink-faint); }
